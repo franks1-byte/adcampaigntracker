@@ -1,0 +1,5 @@
+out/
+*.class
+campaigns.csv
+.idea/
+*.iml
